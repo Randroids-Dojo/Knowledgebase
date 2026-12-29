@@ -41,8 +41,8 @@ The working arrangement is wireless between the Steam Controller and OpenPuck, t
 Update Magic-X before configuring the final chain. The tested firmware was `M:V1.12 / S:V1.39`.
 
 1. Download the current updater from Mayflash:
-   - [Magic Adapter Series 2 updater for macOS](https://www.mayflash.com/Update/280.html)
-   - [Magic-X firmware for Windows](https://www.mayflash.com/Support/276.html)
+   - [Magic Adapter Series 2 updater for macOS](https://www.mayflash.com/Update/showdownload.php?lang=en&id=280)
+   - [Magic-X firmware for Windows](https://www.mayflash.com/Support/showdownload.php?lang=en&id=276)
 2. Open the updater before connecting Magic-X.
 3. Hold the button on the side of Magic-X while plugging it into the computer.
 4. Release the button after the updater recognizes the adapter.
@@ -133,5 +133,5 @@ Connect a genuine supported controller to the Magic-X with a USB data cable. In 
 
 - [OpenPuck repository](https://github.com/safijari/openpuck)
 - [OpenPuck WebUSB configurator](https://safijari.github.io/openpuck/)
-- [Mayflash Magic-X product and controller compatibility](https://www.mayflash.com/product/magic_x.html)
-- [Mayflash Magic-X firmware](https://www.mayflash.com/Support/276.html)
+- [Mayflash Magic-X product and controller compatibility](https://www.mayflash.com/product/showproduct.php?id=51)
+- [Mayflash Magic-X firmware](https://www.mayflash.com/Support/showdownload.php?lang=en&id=276)
